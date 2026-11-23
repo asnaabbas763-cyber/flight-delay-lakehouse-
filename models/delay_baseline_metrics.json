@@ -1,0 +1,39 @@
+{
+  "engine": "scikit-learn RandomForestClassifier",
+  "accuracy": 0.8242,
+  "report": {
+    "0": {
+      "precision": 0.8243104698557175,
+      "recall": 0.9998180218980316,
+      "f1-score": 0.9036210630191058,
+      "support": 32971.0
+    },
+    "1": {
+      "precision": 0.3333333333333333,
+      "recall": 0.0004268032437046522,
+      "f1-score": 0.0008525149190110827,
+      "support": 7029.0
+    },
+    "accuracy": 0.8242,
+    "macro avg": {
+      "precision": 0.5788219015945254,
+      "recall": 0.5001224125708681,
+      "f1-score": 0.45223678896905845,
+      "support": 40000.0
+    },
+    "weighted avg": {
+      "precision": 0.7380335125403216,
+      "recall": 0.8242,
+      "f1-score": 0.7449820599042166,
+      "support": 40000.0
+    }
+  },
+  "rows_used": 200000,
+  "features": [
+    "departure_hour",
+    "distance",
+    "month",
+    "day_of_week"
+  ],
+  "target": "departure_delay_minutes > 15 (Severe Disruption)"
+}
