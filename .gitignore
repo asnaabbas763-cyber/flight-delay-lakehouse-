@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints
+
+# Data files (Large Lakehouse storage)
+data/raw/*.csv
+data/bronze/*.parquet
+data/silver/*.parquet
+data/gold/*.parquet
+
+# Generated reports
+reports/validation_results.json
+reports/validation_report.md
+
+# Pipeline runner (replaced by Airflow DAG)
+pipeline.py
+
+# OS files
+.DS_Store
+Thumbs.db
